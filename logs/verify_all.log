@@ -1,0 +1,24 @@
+[1/4] Verifying Lemma 1 (Simultaneous square-free rough linear forms)...
+  PASS: 30 Lemma 1 tuples verified; concrete good density 3695/5000 = 0.7390 > 11/45 = 0.2444
+  PASS (negative control 1a): odd D=49 makes simultaneous oddness of q(t) and M(t) impossible
+  PASS (negative control 1b): p | D makes p*q == 1 (mod D) unsolvable
+[2/4] Verifying Lemmas 3 & 4 (Grid separation and bad residue density)...
+  PASS: 5976 Lemma 3 instances verified + negative control 2a (exact collision at p_i | ell)
+  PASS: 2025 exhaustive Lemma 4 residue checks + negative control 2b (violation in B_{p,q}(D))
+[3/4] Verifying concrete multi-block (Round 1) and multi-round (Rounds 1 & 2) constructions...
+  PASS (Test 3a): Round 1 (2 blocks, 6 points, 30 ordered pairs) all square-free, P^->2, min |ka-b| = 1007.000000 >= 1
+  PASS (Test 3b): 2-round construction (y1=2 -> y2=3, 3 points, D2=7836576) exact reduced square-free & P^->3 in R2, min |ka-b| = 105.602846 >= 1
+  PASS (negative control 3c): skipping B_{p,q}(D) filter yields |k*a0 - a_new| = 4.888073e-01 < 1
+  PASS (negative control 3d): omitting D|(pq-1) leaves square factor in numerator 8904968
+  PASS (negative control 3e): allowing p1 | ell in Round 2 yields |k*a1 - a2| = 6.491019e-18 < 1
+[4/4] Verifying Lemma 2 inequalities, constants, and finite rough square-free witnesses...
+  PASS: y=1, omega=1 witness achieves W(P)=1.48680 > target=0.25000
+  PASS: y=1, omega=2 witness achieves W(P)=0.50412 > target=0.25000
+  PASS: y=2, omega=1 witness achieves W(P)=0.76545 > target=0.12500
+  PASS: y=2, omega=2 witness achieves W(P)=0.22800 > target=0.12500
+  PASS: y=3, omega=1 witness achieves W(P)=0.46204 > target=0.08333
+  PASS: y=3, omega=2 witness achieves W(P)=0.11889 > target=0.08333
+  PASS: y=5, omega=1 witness achieves W(P)=0.33777 > target=0.06667
+  PASS: y=5, omega=2 witness achieves W(P)=0.07363 > target=0.06667
+  PASS (negative control 4a): violating gcd(L, P_y)=1 makes E cap S_y empty
+ALL CHECKS PASSED in 0.32s (verify_all.py)

@@ -1,0 +1,15 @@
+[1/4] Independent brute-force check of Lemma 1 (no CRT)...
+  PASS: (48, 101, 606) brute-force density 26/32 = 0.8125 > 11/45; witness q=29, M=61
+  PASS: (48, 103, 3090) brute-force density 17/17 = 1.0000 > 11/45; witness q=199, M=427
+  PASS: (72, 107, 3210) brute-force density 11/12 = 0.9167 > 11/45; witness q=251, M=373
+  PASS: (96, 109, 22890) brute-force density 6/6 = 1.0000 > 11/45; witness q=517, M=587
+  PASS (negative control A): even q never solves p*q == 1 (mod 48)
+[2/4] Independent Dirichlet character & Abel-average check of Lemma 2...
+  PASS: Dirichlet orthogonality, |S_chi|<=M, |L|<=M, |R_chi|<=1/2, and subtraction identity verified
+[3/4] Independent pure-integer-pair verification of multi-block Round 1 separation...
+  PASS: 6 points (30 ordered pairs) verified by pure integer cross-multiplication; min |ka-b| = 529.669632 >= 1
+  PASS (negative control B): planted near-multiple caught with |k*a - b| = 0.000017 < 1
+  PASS (negative control C): non-primitive labels {15, 45} caught with |3*a - b| = 0 < 1
+[4/4] Independent check of weight transfer and harmonic divergence...
+  PASS: weight transfer and harmonic divergence verified (R=50000 partial sum = 0.040613)
+ALL INDEPENDENT CHECKS PASSED in 0.16s (verify_independent.py)
